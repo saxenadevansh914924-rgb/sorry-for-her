@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Muskan Shrivastava</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="heartCanvas" aria-hidden="true"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <a class="brand" href="#home" aria-label="For Muskan">M<span>S</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#sorry">Sorry</a>
+      <a href="#voice">Voice</a>
+      <a href="#promise">Promise</a>
+      <a href="#love">Love</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/hero-letter.png" alt="A romantic apology letter with roses and warm lights" />
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">A small website for the biggest apology</p>
+        <h1 class="hero-title reveal">
+          Muskan<br />
+          <span>Shrivastava</span>
+        </h1>
+        <p class="hero-copy reveal">
+          Aap naaraz hain, aur mujhe pata hai ki mujhe bas words nahi, apni feelings express karni hai.
+          Ye page sirf ek sorry nahi hai. Ye meri taraf se ek honest promise hai.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn primary" href="#sorry">Meri baat suno</a>
+          <button class="btn soft" id="quickVoiceBtn">Aapki voice sunu</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sorry-section" id="sorry">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Dil se sorry</p>
+        <h2>Mujhe maaf kar do , <span>Muski ji</span></h2>
+        <p>
+          Maine kabhi aapko backup plan ki tarah nahi dekha. Mere liye aap meri choice nahi, meri priority hain.
+        </p>
+      </div>
+
+      <div class="apology-grid">
+        <article class="apology-card reveal" data-delay="0">
+          <span>01</span>
+          <h3>Main samajh raha hoon</h3>
+          <p>
+            Aapka gussa sahi ho sakta hai, kyunki agar aap hurt hui hain toh meri zimmedari hai ki main us baat ko lightly na loon.
+            Main dil se sorry bol raha hoon.
+          </p>
+        </article>
+        <article class="apology-card reveal" data-delay="100">
+          <span>02</span>
+          <h3>Aap backup nahi hain</h3>
+          <p>
+            Sach me, maine hamesha aapse future, shaadi aur saath ki baat ki hai. Aap meri life ka important hissa hain,
+            aur main aapko kabhi khona nhi chahtaa. Mai sirf aapka hu aur Aap sirf meri ho. Main aapko kabhi bhi backup plan ki tarah nahi dekhoonga , naa to aapko abhi tk maine is nazar se dekha aur na hi aage kabhi dekhoonga. Aap meri choice nahi, meri priority hain.
+          </p>
+        </article>
+        <article class="apology-card reveal" data-delay="200">
+          <span>03</span>
+          <h3>Main aapka saath dunga</h3>
+          <p>
+            Aapki baatein, aapka gussa, aapki awaaz, sab kuch mujhe pyaara lagta hai. Main promise karta hoon ki har situation me
+            aapko samjhunga aur aapke saath dunga.
+          </p>
+        </article>
+      </div>
+    </section>
+    <section class="section voice-section" id="voice">
+      <div class="voice-visual reveal" aria-hidden="true">
+        <div class="pulse-ring ring-one"></div>
+        <div class="pulse-ring ring-two"></div>
+        <div class="pulse-ring ring-three"></div>
+        <div class="mic">🎙</div>
+        <div class="bars">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="voice-content reveal">
+        <h2>Aapki awaaz, meri favourite cheez</h2>
+        <p>
+          Jab aap gaati hain ya voice note bhejti hain, sach me mera mood change ho jata hai. Aapki voice mere liye sukoon jaisi hai.
+          Isliye maine is page me aapki voice ko sabse special jagah di hai. Aap kah rhi thi ki aap kabhi voice note  nhi bhejogi ,but yr mai aapse itni door hu bs voice hi to hai ,jisse mai aapki feelings samjh sakta hu , agr aap voice note nhi bhejogi to mai aapki feelings ko kaise samajh paunga.
+        </p>
+
+        <div class="audio-panel" id="voicePanel">
+          <div class="audio-info">
+            <div class="audio-icon">M</div>
+            <div>
+              <h3>meri baby  ki voice</h3>
+              <p>Dil se saved, baar-baar sunne ke liye</p>
+            </div>
+          </div>
+          <audio id="voiceAudio" controls preload="metadata">
+            <source src="audio.mpeg" type="audio/mpeg" />
+            Your browser does not support this audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="section promise-section" id="promise">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Mera promise</p>
+        <h2>Sirf sorry nahi, <span>change bhi</span></h2>
+      </div>
+
+      <div class="promise-list">
+        <div class="promise-item reveal" data-delay="0">
+          <strong>Sununga</strong>
+          <p>Aapki har baat ko bina interrupt kiye, bina defend kiye, honestly sununga.</p>
+        </div>
+        <div class="promise-item reveal" data-delay="80">
+          <strong>Samjhunga</strong>
+          <p>Jahan maine aapko hurt kiya, wahan main apni galti accept karunga aur better banunga.</p>
+        </div>
+        <div class="promise-item reveal" data-delay="160">
+          <strong>Saath dunga</strong>
+          <p>Good mood ho ya gussa, easy day ho ya tough day, main aapke saath rahunga.</p>
+        </div>
+        <div class="promise-item reveal" data-delay="240">
+          <strong>Respect karunga</strong>
+          <p>Aapki feelings, boundaries aur trust ko main hamesha seriously loonga.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section love-section" id="love">
+      <div class="section-heading reveal">
+        <p class="section-kicker">For my Muskan</p>
+        <h2>Aap meri <span>muskurahat</span> hain</h2>
+        <p>
+          Ye chhote-chhote notes button dabane par aapke liye kuchh msg hain. Har note me wahi baat hai jo main roz feel karta hoon.
+        </p>
+      </div>
+
+      <div class="note-stage reveal">
+        <button class="btn primary large" id="loveBtn"> please click me, my baby </button>
+        <div class="note-card" id="noteCard">
+          <p id="loveNote">Aap meri life ka sabse pyaara hissa hain.</p>
+        </div>
+        <p class="counter"><span id="noteCount">0</span> notes opened for Muskan</p>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-inner reveal">
+        <p class="section-kicker">Last request</p>
+        <h2>Muskura do na?</h2>
+        <p>
+          Muski ji , aap meri jaan hain. Please naaraz mat raho. Main aapse bahut pyaar karta hoon,
+          aur main chahta hoon aap mujhe daat lo , maar lo ,gaali bhi suna do ,but please naraaz mt ho.
+        </p>
+        <button class="btn primary" id="smileBtn">Muskura do</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="backgroundSong" preload="auto" loop>
+    <source src="song.mpeg" type="audio/mpeg" />
+    Your browser does not support this audio.
+  </audio>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
